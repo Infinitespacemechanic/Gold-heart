@@ -1,3 +1,6 @@
+Clarification: Hm is primitive (0.0472), phaseShift + Hm is primitive, residue emerges. Lean = lead/lag = dynamics = phaseShift / T120, not massAfter, not residue.amount > Hm as a rule. Cause: phase never closes exactly. Effect: residue persists. Mass rests, phase never closes, shells stay live.
+
+
 # Gold-heart — P=NP in Our System
 
 One guy in a garage with AI.
